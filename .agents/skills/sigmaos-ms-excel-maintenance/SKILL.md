@@ -1,6 +1,6 @@
 ---
 name: sigmaos-ms-excel-maintenance
-description: Maintain SigmaOS-ms-excel (system): MS Excel workbook and formula engine bridge for SigmaOS
+description: "Maintain SigmaOS-ms-excel (system): MS Excel workbook and formula engine bridge for SigmaOS"
 ---
 
 # SigmaOS-ms-excel Maintenance & Parity Skill
